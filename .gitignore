@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and logs
+.env
+*.log
+
+# Generated files
+assets/stl/
+camera.json
+
+# Recordings
+*.webm
+*.mp4
+*.mov
+
+# Third-party documents
+*datasheet*.pdf
+
+# Source material for the LinkedIn video
+Source of Video/
